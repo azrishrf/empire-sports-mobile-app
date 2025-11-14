@@ -1,0 +1,57 @@
+name: empire_sports_mobile
+description: Empire Sports Mobile App - A sports e-commerce mobile application
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_auth: ^4.16.0
+  cloud_firestore: ^4.14.0
+  firebase_storage: ^11.5.6
+
+  # State Management
+  provider: ^6.1.1
+
+  # UI & Animations
+  cupertino_icons: ^1.0.6
+  cached_network_image: ^3.3.1
+  flutter_svg: ^2.0.10+1
+  animate_do: ^3.3.4
+  lottie: ^3.0.0
+  shimmer: ^3.0.0
+
+  # Utilities
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  google_sign_in: ^6.2.1
+  google_fonts: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/Sandals/
+    - assets/images/Sneakers/
+    - assets/images/Basketball/
+    - assets/images/Clothing/
+    - assets/images/Running/
+    - assets/logo/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/logo/empire_sports_logo.png"
